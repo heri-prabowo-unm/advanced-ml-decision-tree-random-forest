@@ -1,0 +1,6 @@
+{
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "timing": "30 batch predictions, 3 warmups, includes scaling; RF n_jobs=-1"
+}

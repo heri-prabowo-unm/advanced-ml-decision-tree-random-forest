@@ -1,0 +1,31 @@
+Komponen,Manual,Python,Status
+Entropy total,0.970951,0.9709505944546686,PASS
+IG Error_Spike,0.609987,0.6099865470109874,PASS
+Gain Ratio Error_Spike,0.609987,0.6099865470109874,PASS
+Gini split 1,0.2222222222222222,0.2222222222222222,PASS
+Gini split 2,0,0.0,PASS
+Gini split 3,0.3888888888888889,0.38888888888888884,PASS
+Gini split 4,0.4,0.4,PASS
+Gini split 5,0.2222222222222222,0.2222222222222222,PASS
+Gini split 6,0.4444444444444444,0.4444444444444444,PASS
+Root RF 1,Error_Spike,Error_Spike,PASS
+Root RF 2,CPU_Load,CPU_Load,PASS
+Root RF 3,Error_Spike,Error_Spike,PASS
+Uji 1 P1,Tidak,Tidak,PASS
+Uji 1 P2,Ya,Ya,PASS
+Uji 1 P3,Tidak,Tidak,PASS
+Uji 1 Mayoritas,Tidak,Tidak,PASS
+Uji 2 P1,Ya,Ya,PASS
+Uji 2 P2,Tidak,Tidak,PASS
+Uji 2 P3,Ya,Ya,PASS
+Uji 2 Mayoritas,Ya,Ya,PASS
+IG CPU_Load,0.046439,0.0464393446710154,PASS
+IG Error_Spike,0.609987,0.6099865470109874,PASS
+IG Traffic_Burst,0,0.0,PASS
+IG Backup_Fail,0.046439,0.0464393446710154,PASS
+Split Info CPU_Load,1.521928,1.5219280948873621,PASS
+Split Info Error_Spike,1,1.0,PASS
+Split Info Traffic_Burst,1,1.0,PASS
+Split Info Backup_Fail,0.970951,0.9709505944546686,PASS
+Root gain,Error_Spike,Error_Spike,PASS
+Root ratio,Error_Spike,Error_Spike,PASS

@@ -1,0 +1,6 @@
+{
+  "criterion": "entropy",
+  "max_depth": 4,
+  "random_state": 42,
+  "scaling": false
+}
