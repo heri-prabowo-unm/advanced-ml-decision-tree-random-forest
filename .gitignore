@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment secrets
+.env
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Generated models
+*.joblib
+*.pkl
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated experiment output
+T13_final/
